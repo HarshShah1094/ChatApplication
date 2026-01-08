@@ -1,0 +1,11 @@
+.chat-page {
+  display: flex;
+  height: 100vh;
+  background-color: var(--background);
+}
+
+@media (max-width: 768px) {
+  .chat-page {
+    flex-direction: column;
+  }
+}
